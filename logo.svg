@@ -1,0 +1,71 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient definitions -->
+    <linearGradient id="primaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="secondaryGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f5576c;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00f2fe;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background circle with gradient -->
+  <circle cx="25" cy="30" r="20" fill="url(#primaryGradient)" opacity="0.1"/>
+  
+  <!-- Main logo icon - Deployment/Launch symbol -->
+  <g transform="translate(15, 20)">
+    <!-- Rocket/Deployment icon -->
+    <path d="M8 20 L12 16 L16 20 L12 24 Z" fill="url(#primaryGradient)"/>
+    <path d="M10 18 L14 18 L14 22 L10 22 Z" fill="url(#secondaryGradient)"/>
+    
+    <!-- Launch trajectory -->
+    <path d="M12 24 Q12 28 8 32" stroke="url(#accentGradient)" stroke-width="2" fill="none" opacity="0.7"/>
+    <path d="M12 24 Q12 28 16 32" stroke="url(#accentGradient)" stroke-width="2" fill="none" opacity="0.7"/>
+    
+    <!-- Speed lines -->
+    <line x1="6" y1="26" x2="4" y2="28" stroke="url(#accentGradient)" stroke-width="1" opacity="0.6"/>
+    <line x1="18" y1="26" x2="20" y2="28" stroke="url(#accentGradient)" stroke-width="1" opacity="0.6"/>
+    <line x1="6" y1="30" x2="4" y2="32" stroke="url(#accentGradient)" stroke-width="1" opacity="0.4"/>
+    <line x1="18" y1="30" x2="20" y2="32" stroke="url(#accentGradient)" stroke-width="1" opacity="0.4"/>
+  </g>
+  
+  <!-- Text: Suggestly -->
+  <text x="55" y="25" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#2d3748">
+    Suggestly
+  </text>
+  
+  <!-- Text: G4Plus -->
+  <text x="55" y="40" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="url(#primaryGradient)">
+    G4Plus
+  </text>
+  
+  <!-- Tagline -->
+  <text x="55" y="50" font-family="Arial, sans-serif" font-size="8" fill="#718096" opacity="0.8">
+    DEPLOYMENT PLATFORM
+  </text>
+</svg>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

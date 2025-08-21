@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Payment Successful - SuggestlyG4Plus</title>
+    <meta
+      name="description"
+      content="Your payment was successful! Welcome to SuggestlyG4Plus deployment platform."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .success-animation {
+        animation: successPulse 2s ease-in-out;
+      }
+      @keyframes successPulse {
+        0% {
+          transform: scale(1);
+        }
+        50% {
+          transform: scale(1.1);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+      .checkmark {
+        animation: checkmarkDraw 1s ease-in-out forwards;
+      }
+      @keyframes checkmarkDraw {
+        0% {
+          stroke-dashoffset: 100;
+        }
+        100% {
+          stroke-dashoffset: 0;
+        }
+      }
+    </style>
+  </head>
+  <body class="bg-gradient-to-br from-green-50 to-blue-50 min-h-screen">
+    <div class="max-w-4xl mx-auto py-16 px-4 sm:px-6 lg:px-8">
+      <!-- Success Header -->
+      <div class="text-center mb-12">
+        <div
+          class="success-animation inline-flex items-center justify-center w-24 h-24 bg-green-100 rounded-full mb-6"
+        >
+          <svg
+            class="w-12 h-12 text-green-600 checkmark"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="3"
+              d="M5 13l4 4L19 7"
+              stroke-dasharray="100"
+              stroke-dashoffset="100"
+            ></path>
+          </svg>
+        </div>
+        <h1 class="text-4xl font-bold text-gray-900 mb-4">Payment Successful!</h1>
+        <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+          Thank you for choosing SuggestlyG4Plus! Your deployment platform is now ready to use.
+        </p>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="bg-white rounded-xl shadow-lg p-8 mb-8">
+        <h2 class="text-2xl font-semibold text-gray-900 mb-6">Order Summary</h2>
+        <div id="orderDetails" class="space-y-4">
+          <!-- Order details will be populated by JavaScript -->
+        </div>
+      </div>
+
+      <!-- Next Steps -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+        <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+          <div
+            class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <svg
+              class="w-6 h-6 text-blue-600"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 6v6m0 0v6m0-6h6m-6 0H6"
+              ></path>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Start Deploying</h3>
+          <p class="text-gray-600">Upload your project files and deploy to your chosen platform.</p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+          <div
+            class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <svg
+              class="w-6 h-6 text-purple-600"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+              ></path>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">View Analytics</h3>
+          <p class="text-gray-600">Monitor your deployments and track performance metrics.</p>
+        </div>
+
+        <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+          <div
+            class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4"
+          >
+            <svg
+              class="w-6 h-6 text-green-600"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+              ></path>
+            </svg>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Get Support</h3>
+          <p class="text-gray-600">Need help? Our support team is here to assist you.</p>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div class="text-center space-y-4">
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a
+            href="/dashboard"
+            class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors inline-flex items-center justify-center"
+          >
+            <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2H5a2 2 0 00-2-2z"
+              ></path>
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M8 5a2 2 0 012-2h4a2 2 0 012 2v6H8V5z"
+              ></path>
+            </svg>
+            Go to Dashboard
+          </a>
+          <a
+            href="/pricing"
+            class="border border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors inline-flex items-center justify-center"
+          >
+            <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"
+              ></path>
+            </svg>
+            View Plans
+          </a>
+        </div>
+        <a href="/" class="text-blue-600 hover:text-blue-800 font-medium"> ← Back to Home </a>
+      </div>
+
+      <!-- Welcome Message -->
+      <div
+        class="mt-12 bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl p-8 text-white text-center"
+      >
+        <h3 class="text-2xl font-bold mb-4">Welcome to SuggestlyG4Plus!</h3>
+        <p class="text-blue-100 mb-6">
+          You're now part of an elite community of developers who trust our platform for their
+          deployment needs.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4 text-sm">
+          <span class="bg-white bg-opacity-20 px-3 py-1 rounded-full">🚀 Fast Deployments</span>
+          <span class="bg-white bg-opacity-20 px-3 py-1 rounded-full">🔒 Secure & Reliable</span>
+          <span class="bg-white bg-opacity-20 px-3 py-1 rounded-full">📊 Advanced Analytics</span>
+          <span class="bg-white bg-opacity-20 px-3 py-1 rounded-full">🎯 AI-Powered</span>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Parse URL parameters to get session details
+      const urlParams = new URLSearchParams(window.location.search);
+      const sessionId = urlParams.get('session_id');
+
+      // Populate order details if session ID is available
+      if (sessionId) {
+        // In a real implementation, you would fetch session details from your backend
+        const orderDetails = document.getElementById('orderDetails');
+        orderDetails.innerHTML = `
+                <div class="flex justify-between items-center py-3 border-b border-gray-200">
+                    <span class="text-gray-600">Session ID:</span>
+                    <span class="font-mono text-sm text-gray-900">${sessionId}</span>
+                </div>
+                <div class="flex justify-between items-center py-3 border-b border-gray-200">
+                    <span class="text-gray-600">Status:</span>
+                    <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                        ✅ Paid
+                    </span>
+                </div>
+                <div class="flex justify-between items-center py-3 border-b border-gray-200">
+                    <span class="text-gray-600">Date:</span>
+                    <span class="text-gray-900">${new Date().toLocaleDateString()}</span>
+                </div>
+                <div class="flex justify-between items-center py-3">
+                    <span class="text-gray-600">Time:</span>
+                    <span class="text-gray-900">${new Date().toLocaleTimeString()}</span>
+                </div>
+            `;
+      }
+
+      // Add some interactive effects
+      document.addEventListener('DOMContentLoaded', function () {
+        // Animate elements on page load
+        const elements = document.querySelectorAll('.bg-white');
+        elements.forEach((element, index) => {
+          element.style.opacity = '0';
+          element.style.transform = 'translateY(20px)';
+          setTimeout(() => {
+            element.style.transition = 'all 0.6s ease-out';
+            element.style.opacity = '1';
+            element.style.transform = 'translateY(0)';
+          }, index * 100);
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "timestamp": "2025-08-18T18:05:39.490Z",
+  "project": {
+    "id": "prj_VHjlMPGPofRCyQMWHvdD8MVrPyLY",
+    "name": "suggestlyg4plus",
+    "teamId": "tyrones-projects-ae85b741"
+  },
+  "domain": {
+    "name": "suggestlyg4plus.io",
+    "dnsRecords": {
+      "aRecord": {
+        "type": "A",
+        "name": "@",
+        "value": "76.76.19.19",
+        "ttl": 3600
+      },
+      "cnameRecord": {
+        "type": "CNAME",
+        "name": "www",
+        "value": "suggestlyg4plus.vercel.app",
+        "ttl": 3600
+      }
+    }
+  },
+  "nextSteps": [
+    "Get Vercel API token from https://vercel.com/account/tokens",
+    "Update .env.domain with your token",
+    "Run: node scripts/force-domain-config.mjs",
+    "Configure DNS records at domain registrar",
+    "Wait for domain verification (24-48 hours)"
+  ]
+}

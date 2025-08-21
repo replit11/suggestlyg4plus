@@ -1,0 +1,55 @@
+import React from 'react';
+import { motion } from 'framer-motion';
+;
+const HomepageDebug = () => {
+  const sections = [{ id: 1, name: 'Header Section', color: 'bg-blue-500' }, { id: 2, name: 'AI Bots Section', color: 'bg-green-500' }, { id: 3, name: 'Warning System', color: 'bg-yellow-500' }, { id: 4, name: 'System Status Panel', color: 'bg-red-500' }, { id: 5, name: 'System Metrics Panel', color: 'bg-purple-500' }, { id: 6, name: 'System Health Panel', color: 'bg-pink-500' }, { id: 7, name: 'Action Buttons', color: 'bg-indigo-500' }, { id: 8, name: 'Bottom Section', color: 'bg-gray-500' }, ];
+;
+  return (;
+    <div className="min-h-screen bg-black text-white p-8">;
+      <h1 className="text-3xl font-bold mb-8 text-center">🏠 HOMEPAGE DEBUG</h1>;
+      <div className="space-y-4">;
+        { sections.map((section) => (;
+          <motion.div;
+            key={section.id };
+            initial={ { opacity: 0, x: -50 }};
+            animate={ { opacity: 1, x: 0 }};
+            transition={ { delay: section.id * 0.1 }};
+            className={ `${section.color } p-6 rounded-lg shadow-lg`};
+          >;
+            <h2 className="text-xl font-bold mb-2">;
+              Section { section.id }: { section.name };
+            </h2>;
+            <p className="text-sm opacity-80">;
+              This section should be visible on the homepage. If you can see this,  the section is;
+              rendering correctly.;
+            </p>;
+          </motion.div>;
+        ))};
+      </div>;
+      <div className="mt-12 p-6 bg-gray-800 rounded-lg">;
+        <h3 className="text-xl font-bold mb-4">🔍 Debug Information: </h3>;
+        <ul className="space-y-2 text-sm">;
+          <li>✅ React is working</li>;
+          <li>✅ Framer Motion is working</li>;
+          <li>✅ Tailwind CSS is working</li>;
+          <li>✅ Components are rendering</li>;
+          <li>✅ Animations are working</li>;
+        </ul>;
+      </div>;
+      <div className="mt-8 text-center">;
+        <p className="text-gray-400">;
+          If you can see all these colored sections, the homepage should display correctly.;
+          <br />;
+          The actual homepage has similar sections but with more complex styling.;
+        </p>;
+      </div>;
+    </div>;
+  );
+};
+;
+export default HomepageDebug;
+;
+;
+
+
+

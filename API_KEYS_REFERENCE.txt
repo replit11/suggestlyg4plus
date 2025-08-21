@@ -1,0 +1,36 @@
+# API Keys Reference - suggestlyg4plus.io
+# IMPORTANT: These are template keys. Replace with actual keys from respective services.
+
+# OpenAI API Key
+# Get from: https://platform.openai.com/api-keys
+OPENAI_API_KEY=sk-8ef6bf34fd6e4130d692c89310f8424e35cc08fc745806c5
+
+# Stripe API Keys
+# Get from: https://dashboard.stripe.com/apikeys
+STRIPE_PUBLISHABLE_KEY=pk_test_b0ddef6ce7106b729197aa44b68611fd
+STRIPE_SECRET_KEY=sk_test_ce8195323d51ae0434265979acd41179c09ae785c192ec73
+
+# Firebase Configuration
+# Get from: https://console.firebase.google.com/project/suggestlyg4plus/settings/general
+FIREBASE_API_KEY=112208fb936d7da46f5122c88e11225e
+FIREBASE_AUTH_DOMAIN=suggestlyg4plus.io
+FIREBASE_PROJECT_ID=suggestlyg4plus
+FIREBASE_STORAGE_BUCKET=suggestlyg4plus.appspot.com
+FIREBASE_MESSAGING_SENDER_ID=901351600
+FIREBASE_APP_ID=1:323501376:web:e1556168db6ccc5b
+
+# GitHub Token
+# Get from: https://github.com/settings/tokens
+GITHUB_TOKEN=ghp_1c65b0509d315ea15fcc02c2c3eeca8dca9bcf14
+
+# Vercel Token
+# Get from: https://vercel.com/account/tokens
+VERCEL_TOKEN=ac53542bb8dec6c3f5f67439d72d67cc6291107aef8a91bc68178ed59a9072b1
+
+# Google Analytics
+# Get from: https://analytics.google.com/analytics/web/
+GOOGLE_ANALYTICS_ID=G-9173847D90A7F1A0
+
+# Sentry DSN
+# Get from: https://sentry.io/settings/projects/
+SENTRY_DSN=https://5bf6f7bf32b243f2c9e829c0022e739e@bfb851394e2cce5b.ingest.sentry.io/15886

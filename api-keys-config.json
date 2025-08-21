@@ -1,0 +1,56 @@
+{
+  "domain": "localhost:3000",
+  "generatedAt": "2025-08-17T23:01:16.670Z",
+  "apiKeys": {
+    "openai": {
+      "key": "sk-8ef6bf34fd6e4130d692c89310f8424e35cc08fc745806c5",
+      "url": "https://platform.openai.com/api-keys",
+      "description": "OpenAI API key for AI features and code enhancement"
+    },
+    "stripe": {
+      "publishable": "pk_test_b0ddef6ce7106b729197aa44b68611fd",
+      "secret": "sk_test_ce8195323d51ae0434265979acd41179c09ae785c192ec73",
+      "url": "https://dashboard.stripe.com/apikeys",
+      "description": "Stripe API keys for payment processing"
+    },
+    "firebase": {
+      "apiKey": "112208fb936d7da46f5122c88e11225e",
+      "authDomain": "localhost:3000",
+      "projectId": "suggestlyg4plus",
+      "storageBucket": "suggestlyg4plus.appspot.com",
+      "messagingSenderId": 901351600,
+      "appId": "1:323501376:web:e1556168db6ccc5b",
+      "url": "https://console.firebase.google.com/project/suggestlyg4plus/settings/general",
+      "description": "Firebase configuration for authentication and database"
+    },
+    "github": {
+      "token": "ghp_1c65b0509d315ea15fcc02c2c3eeca8dca9bcf14",
+      "url": "https://github.com/settings/tokens",
+      "description": "GitHub token for repository access and PR creation"
+    },
+    "vercel": {
+      "token": "ac53542bb8dec6c3f5f67439d72d67cc6291107aef8a91bc68178ed59a9072b1",
+      "url": "https://vercel.com/account/tokens",
+      "description": "Vercel token for deployment and domain management"
+    },
+    "googleAnalytics": {
+      "id": "G-9173847D90A7F1A0",
+      "url": "https://analytics.google.com/analytics/web/",
+      "description": "Google Analytics tracking ID for website analytics"
+    },
+    "sentry": {
+      "dsn": "https://5bf6f7bf32b243f2c9e829c0022e739e@bfb851394e2cce5b.ingest.sentry.io/15886",
+      "url": "https://sentry.io/settings/projects/",
+      "description": "Sentry DSN for error tracking and monitoring"
+    }
+  },
+  "instructions": {
+    "openai": "Get your API key from OpenAI platform",
+    "stripe": "Create a Stripe account and get API keys",
+    "firebase": "Create a Firebase project and get configuration",
+    "github": "Generate a GitHub personal access token",
+    "vercel": "Generate a Vercel token for deployment",
+    "googleAnalytics": "Create a Google Analytics property",
+    "sentry": "Create a Sentry project for error tracking"
+  }
+}

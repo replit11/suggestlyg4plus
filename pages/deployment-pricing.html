@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deployment Pricing - SuggestlyG4Plus</title>
+    <meta
+      name="description"
+      content="Choose the perfect deployment plan for your projects. From simple static sites to enterprise applications, we have you covered."
+    />
+    <link rel="stylesheet" href="../src/index.css" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      .pricing-card {
+        transition: all 0.3s ease;
+      }
+      .pricing-card:hover {
+        transform: translateY(-5px);
+        box-shadow:
+          0 20px 25px -5px rgba(0, 0, 0, 0.1),
+          0 10px 10px -5px rgba(0, 0, 0, 0.04);
+      }
+      .feature-list {
+        list-style: none;
+        padding: 0;
+      }
+      .feature-list li {
+        padding: 0.5rem 0;
+        border-bottom: 1px solid #f3f4f6;
+      }
+      .feature-list li:last-child {
+        border-bottom: none;
+      }
+      .feature-list li::before {
+        content: '✅';
+        margin-right: 0.5rem;
+        color: #10b981;
+      }
+      .limitation-list li::before {
+        content: '❌';
+        margin-right: 0.5rem;
+        color: #ef4444;
+      }
+    </style>
+  </head>
+  <body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white shadow-sm">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center py-6">
+          <div class="flex items-center">
+            <h1 class="text-2xl font-bold text-gray-900">SuggestlyG4Plus</h1>
+          </div>
+          <nav class="hidden md:flex space-x-8">
+            <a href="../index.html" class="text-gray-600 hover:text-gray-900">Home</a>
+            <a href="#" class="text-blue-600 font-semibold">Pricing</a>
+            <a href="../pages/terms-and-conditions.html" class="text-gray-600 hover:text-gray-900"
+              >Terms</a
+            >
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="py-12 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto">
+        <!-- Hero Section -->
+        <div class="text-center mb-16">
+          <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">
+            Deployment Pricing Plans
+          </h1>
+          <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+            Choose the perfect deployment plan for your projects. From simple static sites to
+            enterprise applications, we have you covered.
+          </p>
+          <div class="flex justify-center space-x-4">
+            <button
+              class="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+            >
+              Start Free Trial
+            </button>
+            <button
+              class="border border-blue-600 text-blue-600 px-6 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors"
+            >
+              View Features
+            </button>
+          </div>
+        </div>
+
+        <!-- Platform Pricing -->
+        <section class="mb-16">
+          <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">
+            Platform-Specific Pricing
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Vercel -->
+            <div class="bg-white rounded-xl p-6 shadow-lg pricing-card">
+              <h3 class="text-xl font-semibold text-gray-900 mb-2">Vercel</h3>
+              <p class="text-3xl font-bold text-blue-600 mb-2">$2.99</p>
+              <p class="text-sm text-gray-600 mb-4">Low complexity</p>
+              <ul class="text-sm text-gray-600 space-y-1">
+                <li>• Global CDN</li>
+                <li>• Auto-scaling</li>
+                <li>• Serverless functions</li>
+              </ul>
+            </div>
+
+            <!-- Netlify -->
+            <div class="bg-white rounded-xl p-6 shadow-lg pricing-card">
+              <h3 class="text-xl font-semibold text-gray-900 mb-2">Netlify</h3>
+              <p class="text-3xl font-bold text-blue-600 mb-2">$2.99</p>
+              <p class="text-sm text-gray-600 mb-4">Low complexity</p>
+              <ul class="text-sm text-gray-600 space-y-1">
+                <li>• Static hosting</li>
+                <li>• Form handling</li>
+                <li>• Functions</li>
+              </ul>
+            </div>
+
+            <!-- Railway -->
+            <div class="bg-white rounded-xl p-6 shadow-lg pricing-card">
+              <h3 class="text-xl font-semibold text-gray-900 mb-2">Railway</h3>
+              <p class="text-3xl font-bold text-blue-600 mb-2">$4.99</p>
+              <p class="text-sm text-gray-600 mb-4">Medium complexity</p>
+              <ul class="text-sm text-gray-600 space-y-1">
+                <li>• Full-stack</li>
+                <li>• Database hosting</li>
+                <li>• Custom domains</li>
+              </ul>
+            </div>
+
+            <!-- Firebase -->
+            <div class="bg-white rounded-xl p-6 shadow-lg pricing-card">
+              <h3 class="text-xl font-semibold text-gray-900 mb-2">Firebase</h3>
+              <p class="text-3xl font-bold text-blue-600 mb-2">$5.99</p>
+              <p class="text-sm text-gray-600 mb-4">Medium complexity</p>
+              <ul class="text-sm text-gray-600 space-y-1">
+                <li>• Real-time database</li>
+                <li>• Authentication</li>
+                <li>• Hosting</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- Subscription Plans -->
+        <section class="mb-16">
+          <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Subscription Plans</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+            <!-- Free Plan -->
+            <div class="bg-white rounded-xl p-6 shadow-lg pricing-card">
+              <h3 class="text-lg font-semibold text-gray-900 mb-2">Free</h3>
+              <p class="text-3xl font-bold text-blue-600 mb-2">
+                $0<span class="text-lg text-gray-600">/month</span>
+              </p>
+              <p class="text-sm text-gray-600 mb-4">1 deployment/month</p>
+              <ul class="feature-list text-sm text-gray-600 mb-6">
+                <li>Basic project analysis</li>
+                <li>Vercel/Netlify only</li>
+                <li>Community support</li>
+                <li>Standard build time</li>
+                <li>Basic analytics</li>
+              </ul>
+              <button
+                class="w-full bg-gray-100 text-gray-700 py-2 rounded-lg font-semibold hover:bg-gray-200 transition-colors"
+              >
+                Get Started
+              </button>
+            </div>
+
+            <!-- Starter Plan -->
+            <div class="bg-white rounded-xl p-6 shadow-lg pricing-card border-2 border-blue-200">
+              <h3 class="text-lg font-semibold text-gray-900 mb-2">Starter</h3>
+              <p class="text-3xl font-bold text-blue-600 mb-2">
+                $9.99<span class="text-lg text-gray-600">/month</span>
+              </p>
+              <p class="text-sm text-gray-600 mb-4">10 deployments/month</p>
+              <ul class="feature-list text-sm text-gray-600 mb-6">
+                <li>Advanced project analysis</li>
+                <li>All deployment platforms</li>
+                <li>Priority support</li>
+                <li>Custom domains (1)</li>
+                <li>Auto-deployment</li>
+              </ul>
+              <button
+                class="w-full bg-blue-600 text-white py-2 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+              >
+                Start Free Trial
+              </button>
+            </div>
+
+            <!-- Professional Plan -->
+            <div
+              class="bg-white rounded-xl p-6 shadow-lg pricing-card border-2 border-blue-500 relative"
+            >
+              <div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                <span class="bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                  Most Popular
+                </span>
+              </div>
+              <h3 class="text-lg font-semibold text-gray-900 mb-2">Professional</h3>
+              <p class="text-3xl font-bold text-blue-600 mb-2">
+                $29.99<span class="text-lg text-gray-600">/month</span>
+              </p>
+              <p class="text-sm text-gray-600 mb-4">50 deployments/month</p>
+              <ul class="feature-list text-sm text-gray-600 mb-6">
+                <li>Priority support 24/7</li>
+                <li>Unlimited custom domains</li>
+                <li>Advanced analytics</li>
+                <li>Auto-scaling</li>
+                <li>Team collaboration (3)</li>
+              </ul>
+              <button
+                class="w-full bg-blue-600 text-white py-2 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+              >
+                Start Free Trial
+              </button>
+            </div>
+
+            <!-- Business Plan -->
+            <div class="bg-white rounded-xl p-6 shadow-lg pricing-card">
+              <h3 class="text-lg font-semibold text-gray-900 mb-2">Business</h3>
+              <p class="text-3xl font-bold text-blue-600 mb-2">
+                $79.99<span class="text-lg text-gray-600">/month</span>
+              </p>
+              <p class="text-sm text-gray-600 mb-4">200 deployments/month</p>
+              <ul class="feature-list text-sm text-gray-600 mb-6">
+                <li>Dedicated support</li>
+                <li>Advanced security</li>
+                <li>Compliance reporting</li>
+                <li>Custom branding</li>
+                <li>Team collaboration (10)</li>
+              </ul>
+              <button
+                class="w-full bg-blue-600 text-white py-2 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+              >
+                Start Free Trial
+              </button>
+            </div>
+
+            <!-- Enterprise Plan -->
+            <div class="bg-white rounded-xl p-6 shadow-lg pricing-card">
+              <h3 class="text-lg font-semibold text-gray-900 mb-2">Enterprise</h3>
+              <p class="text-3xl font-bold text-blue-600 mb-2">
+                $199.99<span class="text-lg text-gray-600">/month</span>
+              </p>
+              <p class="text-sm text-gray-600 mb-4">Unlimited deployments</p>
+              <ul class="feature-list text-sm text-gray-600 mb-6">
+                <li>White-label deployment</li>
+                <li>SLA guarantees</li>
+                <li>Custom development</li>
+                <li>On-premise options</li>
+                <li>Unlimited team members</li>
+              </ul>
+              <button
+                class="w-full bg-blue-600 text-white py-2 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+              >
+                Contact Sales
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- One-Time Packages -->
+        <section class="mb-16">
+          <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">
+            One-Time Deployment Packages
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Basic Package -->
+            <div class="bg-white rounded-xl p-8 shadow-lg pricing-card">
+              <h3 class="text-2xl font-semibold text-gray-900 mb-4">Basic One-Push</h3>
+              <p class="text-4xl font-bold text-blue-600 mb-2">$4.99</p>
+              <p class="text-gray-600 mb-6">Perfect for small projects</p>
+              <ul class="feature-list text-gray-600 mb-8">
+                <li>Single deployment</li>
+                <li>Project analysis</li>
+                <li>Best platform selection</li>
+                <li>Basic optimization</li>
+                <li>Email notification</li>
+              </ul>
+              <button
+                class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+              >
+                Deploy Now
+              </button>
+            </div>
+
+            <!-- Premium Package -->
+            <div class="bg-white rounded-xl p-8 shadow-lg pricing-card border-2 border-blue-200">
+              <h3 class="text-2xl font-semibold text-gray-900 mb-4">Premium One-Push</h3>
+              <p class="text-4xl font-bold text-blue-600 mb-2">$14.99</p>
+              <p class="text-gray-600 mb-6">For professional developers</p>
+              <ul class="feature-list text-gray-600 mb-8">
+                <li>All platform options</li>
+                <li>Custom domain setup</li>
+                <li>Priority support</li>
+                <li>Advanced optimization</li>
+                <li>Performance monitoring</li>
+              </ul>
+              <button
+                class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+              >
+                Deploy Now
+              </button>
+            </div>
+
+            <!-- Enterprise Package -->
+            <div class="bg-white rounded-xl p-8 shadow-lg pricing-card">
+              <h3 class="text-2xl font-semibold text-gray-900 mb-4">Enterprise One-Push</h3>
+              <p class="text-4xl font-bold text-blue-600 mb-2">$49.99</p>
+              <p class="text-gray-600 mb-6">For complex deployments</p>
+              <ul class="feature-list text-gray-600 mb-8">
+                <li>Security audit</li>
+                <li>Load testing</li>
+                <li>Custom integrations</li>
+                <li>Phone support</li>
+                <li>Priority support 24/7</li>
+              </ul>
+              <button
+                class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+              >
+                Deploy Now
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Add-On Services -->
+        <section class="mb-16">
+          <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">Add-On Services</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Custom Domain -->
+            <div class="bg-white rounded-xl p-6 shadow-lg pricing-card">
+              <div class="flex justify-between items-start mb-4">
+                <h3 class="text-lg font-semibold text-gray-900">Custom Domain Setup</h3>
+                <span class="text-2xl font-bold text-blue-600">$9.99</span>
+              </div>
+              <p class="text-gray-600 mb-4">Professional domain configuration and SSL setup</p>
+              <ul class="text-sm text-gray-600 space-y-1">
+                <li>• DNS configuration</li>
+                <li>• SSL certificate</li>
+                <li>• Domain verification</li>
+              </ul>
+            </div>
+
+            <!-- SEO Optimization -->
+            <div class="bg-white rounded-xl p-6 shadow-lg pricing-card">
+              <div class="flex justify-between items-start mb-4">
+                <h3 class="text-lg font-semibold text-gray-900">SEO Optimization</h3>
+                <span class="text-2xl font-bold text-blue-600">$19.99</span>
+              </div>
+              <p class="text-gray-600 mb-4">Search engine optimization for your deployed site</p>
+              <ul class="text-sm text-gray-600 space-y-1">
+                <li>• Meta tags</li>
+                <li>• Sitemap generation</li>
+                <li>• Schema markup</li>
+              </ul>
+            </div>
+
+            <!-- Security Audit -->
+            <div class="bg-white rounded-xl p-6 shadow-lg pricing-card">
+              <div class="flex justify-between items-start mb-4">
+                <h3 class="text-lg font-semibold text-gray-900">Security Audit</h3>
+                <span class="text-2xl font-bold text-blue-600">$29.99</span>
+              </div>
+              <p class="text-gray-600 mb-4">Comprehensive security analysis and recommendations</p>
+              <ul class="text-sm text-gray-600 space-y-1">
+                <li>• Vulnerability scan</li>
+                <li>• Security headers</li>
+                <li>• Security report</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="mb-16">
+          <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">
+            Frequently Asked Questions
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white rounded-xl p-6 shadow-lg">
+              <h3 class="text-lg font-semibold text-gray-900 mb-3">
+                What's included in each plan?
+              </h3>
+              <p class="text-gray-600">
+                Each plan includes project analysis, automatic platform selection, and deployment.
+                Higher plans include more deployments, custom domains, and advanced features.
+              </p>
+            </div>
+            <div class="bg-white rounded-xl p-6 shadow-lg">
+              <h3 class="text-lg font-semibold text-gray-900 mb-3">Can I change plans anytime?</h3>
+              <p class="text-gray-600">
+                Yes, you can upgrade or downgrade your plan at any time. Changes take effect
+                immediately and are prorated.
+              </p>
+            </div>
+            <div class="bg-white rounded-xl p-6 shadow-lg">
+              <h3 class="text-lg font-semibold text-gray-900 mb-3">
+                What platforms do you support?
+              </h3>
+              <p class="text-gray-600">
+                We support Vercel, Netlify, Railway, Firebase, Heroku, AWS, Google Cloud, and Azure.
+                Free plans are limited to Vercel and Netlify.
+              </p>
+            </div>
+            <div class="bg-white rounded-xl p-6 shadow-lg">
+              <h3 class="text-lg font-semibold text-gray-900 mb-3">Is there a free trial?</h3>
+              <p class="text-gray-600">
+                Yes, we offer a free plan with 1 deployment per month. You can also try any paid
+                plan with a 7-day free trial.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="text-center">
+          <div class="bg-white rounded-xl p-12 shadow-lg">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4">Ready to Deploy?</h2>
+            <p class="text-xl text-gray-600 mb-8">
+              Join thousands of developers who trust SuggestlyG4Plus for their deployment needs.
+            </p>
+            <div class="flex justify-center space-x-4">
+              <button
+                class="bg-blue-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+              >
+                Start Free Trial
+              </button>
+              <button
+                class="border border-blue-600 text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-blue-50 transition-colors"
+              >
+                Contact Sales
+              </button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div>
+            <h3 class="text-lg font-semibold mb-4">SuggestlyG4Plus</h3>
+            <p class="text-gray-400">The ultimate deployment platform for modern developers.</p>
+          </div>
+          <div>
+            <h4 class="font-semibold mb-4">Product</h4>
+            <ul class="space-y-2 text-gray-400">
+              <li><a href="#" class="hover:text-white">Features</a></li>
+              <li><a href="#" class="hover:text-white">Pricing</a></li>
+              <li><a href="#" class="hover:text-white">Documentation</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-semibold mb-4">Support</h4>
+            <ul class="space-y-2 text-gray-400">
+              <li><a href="#" class="hover:text-white">Help Center</a></li>
+              <li><a href="#" class="hover:text-white">Contact Us</a></li>
+              <li><a href="#" class="hover:text-white">Status</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="font-semibold mb-4">Legal</h4>
+            <ul class="space-y-2 text-gray-400">
+              <li>
+                <a href="../pages/terms-and-conditions.html" class="hover:text-white">Terms</a>
+              </li>
+              <li><a href="#" class="hover:text-white">Privacy</a></li>
+              <li><a href="#" class="hover:text-white">Security</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+          <p>&copy; 2025 SuggestlyG4Plus. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

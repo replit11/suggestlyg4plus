@@ -1,0 +1,27 @@
+{
+  "voiceService": {
+    "enabled": true,
+    "personalities": [
+      "sales",
+      "technical",
+      "friendly",
+      "executive"
+    ],
+    "neuralVoices": true
+  },
+  "aiLearning": {
+    "enabled": true,
+    "continuousLearning": true,
+    "adaptiveResponses": true
+  },
+  "salesEnquiry": {
+    "enabled": true,
+    "leadScoring": true,
+    "automatedResponses": true
+  },
+  "domain": {
+    "name": "www.suggestlyg4plus.io",
+    "ssl": true,
+    "cdn": true
+  }
+}

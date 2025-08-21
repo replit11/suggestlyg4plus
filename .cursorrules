@@ -1,0 +1,9 @@
+# Cursor AI Guardrails for SuggestlyG4+
+- Prefer TypeScript and strict types.
+- Avoid introducing breaking UI changes when fixing lint/type errors.
+- Use provided scripts: `npm run sweep` before any PR.
+- For runtime errors like "Cannot read properties of undefined (reading 'add')":
+  - Add null guards, optional chaining, and early returns.
+  - Write a minimal unit test reproducing the crash.
+- Keep components responsive (mobile-first) using CSS grid/flex.
+- All new code must pass ESLint, Vitest, and build.

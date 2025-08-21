@@ -1,0 +1,36 @@
+{
+  "timestamp": "2025-08-18T17:51:45.538Z",
+  "team": {
+    "id": "tyrones-projects-ae85b741",
+    "name": "tyrone's projects",
+    "project": "suggestlyg4plus"
+  },
+  "domain": {
+    "name": "suggestlyg4plus.io",
+    "dnsRecords": {
+      "aRecord": {
+        "type": "A",
+        "name": "@",
+        "value": "76.76.19.19",
+        "ttl": 3600
+      },
+      "cnameRecord": {
+        "type": "CNAME",
+        "name": "www",
+        "value": "suggestlyg4plus.vercel.app",
+        "ttl": 3600
+      }
+    }
+  },
+  "urls": {
+    "current": "https://suggestlyg4plus.vercel.app",
+    "target": "https://suggestlyg4plus.io",
+    "teamDashboard": "https://vercel.com/tyrones-projects-ae85b741/suggestlyg4plus"
+  },
+  "nextSteps": [
+    "Add domain to Vercel dashboard",
+    "Configure DNS records in domain registrar",
+    "Invite team members with appropriate roles",
+    "Set up deployment workflow and permissions"
+  ]
+}

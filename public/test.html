@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SUGGESTLY ELITE - Server Test</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-family: Arial, sans-serif;
+      }
+      .container {
+        text-align: center;
+        max-width: 600px;
+        padding: 2rem;
+      }
+      .status-box {
+        background: rgba(255, 255, 255, 0.1);
+        padding: 2rem;
+        border-radius: 10px;
+        backdrop-filter: blur(10px);
+        margin: 1rem 0;
+      }
+      .success-box {
+        background: rgba(0, 255, 0, 0.1);
+        padding: 1rem;
+        border-radius: 10px;
+        border: 1px solid rgba(0, 255, 0, 0.3);
+        margin: 1rem 0;
+      }
+      .info-box {
+        background: rgba(0, 0, 255, 0.1);
+        padding: 1rem;
+        border-radius: 10px;
+        border: 1px solid rgba(0, 0, 255, 0.3);
+        margin: 1rem 0;
+      }
+      h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+      }
+      h2 {
+        font-size: 1.5rem;
+        margin-bottom: 2rem;
+      }
+      button {
+        background: rgba(255, 255, 255, 0.2);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 5px;
+        cursor: pointer;
+        margin: 0.5rem;
+      }
+      button:hover {
+        background: rgba(255, 255, 255, 0.3);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>🚀 SUGGESTLY ELITE</h1>
+      <h2>Server Test Page</h2>
+
+      <div class="status-box">
+        <h3>✅ Server Status</h3>
+        <p>Port: 3000</p>
+        <p>Status: Operational</p>
+        <p>Protocol: HTTP</p>
+        <p>Response: 200 OK</p>
+      </div>
+
+      <div class="success-box">
+        <h3>🎉 Server is Working!</h3>
+        <p>This is a simple HTML test page</p>
+        <p>If you can see this, the server is working perfectly</p>
+      </div>
+
+      <div class="info-box">
+        <h3>🔧 Next Steps</h3>
+        <p>• If you see this page: Server is working</p>
+        <p>• White page on main app: Browser cache issue</p>
+        <p>• Try incognito mode or clear browser cache</p>
+      </div>
+
+      <div style="margin-top: 2rem">
+        <button onclick="window.location.href='/'">Go to Main App</button>
+        <button onclick="window.location.reload()">Reload This Page</button>
+        <button onclick="clearCache()">Clear Cache (Experimental)</button>
+      </div>
+
+      <div style="margin-top: 2rem; font-size: 0.9rem; opacity: 0.8">
+        <p>Timestamp: <span id="timestamp"></span></p>
+        <p>User Agent: <span id="useragent"></span></p>
+      </div>
+    </div>
+
+    <script>
+      // Display timestamp and user agent
+      document.getElementById('timestamp').textContent = new Date().toLocaleString();
+      document.getElementById('useragent').textContent = navigator.userAgent;
+
+      // Experimental cache clearing
+      function clearCache() {
+        if ('caches' in window) {
+          caches.keys().then(function (names) {
+            for (let name of names) {
+              caches.delete(name);
+            }
+          });
+          alert('Cache cleared! Please reload the page.');
+        } else {
+          alert('Cache API not available. Please clear cache manually.');
+        }
+      }
+
+      // Log page load
+      console.log('🚀 SuggestlyG4Plus Test Page Loaded');
+      console.log('📊 Server Status: Working');
+      console.log('🔧 This is a simple HTML test page');
+    </script>
+  </body>
+</html>

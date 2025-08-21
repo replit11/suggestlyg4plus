@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard - SuggestlyG4Plus</title>
+    <meta
+      name="description"
+      content="Admin dashboard for managing SuggestlyG4Plus deployment platform"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+      .admin-card {
+        transition: all 0.3s ease;
+      }
+      .admin-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+      }
+      .stat-card {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      }
+      .stat-card.success {
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+      }
+      .stat-card.warning {
+        background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+      }
+      .stat-card.danger {
+        background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+      }
+    </style>
+  </head>
+  <body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center py-4">
+          <div class="flex items-center">
+            <h1 class="text-2xl font-bold text-gray-900">SuggestlyG4Plus Admin</h1>
+            <span
+              class="ml-3 px-2 py-1 text-xs font-semibold bg-blue-100 text-blue-800 rounded-full"
+              >v2.0.0</span
+            >
+          </div>
+          <div class="flex items-center space-x-4">
+            <span class="text-sm text-gray-600">Welcome, Admin</span>
+            <button
+              class="bg-red-600 text-white px-4 py-2 rounded-lg text-sm hover:bg-red-700 transition-colors"
+            >
+              Logout
+            </button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
+      <!-- Stats Overview -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+        <div class="stat-card success rounded-lg p-6 text-white admin-card">
+          <div class="flex items-center">
+            <div class="flex-1">
+              <p class="text-sm opacity-90">Total Revenue</p>
+              <p class="text-2xl font-bold">$47,892</p>
+              <p class="text-sm opacity-90">+12.5% from last month</p>
+            </div>
+            <div
+              class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center"
+            >
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1"
+                ></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card warning rounded-lg p-6 text-white admin-card">
+          <div class="flex items-center">
+            <div class="flex-1">
+              <p class="text-sm opacity-90">Active Users</p>
+              <p class="text-2xl font-bold">1,247</p>
+              <p class="text-sm opacity-90">+8.2% from last month</p>
+            </div>
+            <div
+              class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center"
+            >
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197m13.5-9a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0z"
+                ></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card rounded-lg p-6 text-white admin-card">
+          <div class="flex items-center">
+            <div class="flex-1">
+              <p class="text-sm opacity-90">Deployments</p>
+              <p class="text-2xl font-bold">3,891</p>
+              <p class="text-sm opacity-90">+15.3% from last month</p>
+            </div>
+            <div
+              class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center"
+            >
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M9 19l3 3m0 0l3-3m-3 3V10"
+                ></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <div class="stat-card danger rounded-lg p-6 text-white admin-card">
+          <div class="flex items-center">
+            <div class="flex-1">
+              <p class="text-sm opacity-90">Support Tickets</p>
+              <p class="text-2xl font-bold">23</p>
+              <p class="text-sm opacity-90">-5.2% from last month</p>
+            </div>
+            <div
+              class="w-12 h-12 bg-white bg-opacity-20 rounded-lg flex items-center justify-center"
+            >
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192L5.636 18.364M12 2.25a9.75 9.75 0 100 19.5 9.75 9.75 0 000-19.5z"
+                ></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts Section -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+        <!-- Revenue Chart -->
+        <div class="bg-white rounded-lg shadow p-6 admin-card">
+          <h3 class="text-lg font-semibold text-gray-900 mb-4">Revenue Trend</h3>
+          <canvas id="revenueChart" width="400" height="200"></canvas>
+        </div>
+
+        <!-- User Growth Chart -->
+        <div class="bg-white rounded-lg shadow p-6 admin-card">
+          <h3 class="text-lg font-semibold text-gray-900 mb-4">User Growth</h3>
+          <canvas id="userChart" width="400" height="200"></canvas>
+        </div>
+      </div>
+
+      <!-- Recent Activity & Quick Actions -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Recent Payments -->
+        <div class="bg-white rounded-lg shadow p-6 admin-card">
+          <h3 class="text-lg font-semibold text-gray-900 mb-4">Recent Payments</h3>
+          <div class="space-y-3">
+            <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+              <div>
+                <p class="font-medium text-gray-900">John Doe</p>
+                <p class="text-sm text-gray-600">Professional Plan</p>
+              </div>
+              <div class="text-right">
+                <p class="font-semibold text-green-600">$29.99</p>
+                <p class="text-xs text-gray-500">2 hours ago</p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+              <div>
+                <p class="font-medium text-gray-900">Jane Smith</p>
+                <p class="text-sm text-gray-600">Enterprise Plan</p>
+              </div>
+              <div class="text-right">
+                <p class="font-semibold text-green-600">$199.99</p>
+                <p class="text-xs text-gray-500">5 hours ago</p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between p-3 bg-gray-50 rounded-lg">
+              <div>
+                <p class="font-medium text-gray-900">Mike Johnson</p>
+                <p class="text-sm text-gray-600">One-time Deployment</p>
+              </div>
+              <div class="text-right">
+                <p class="font-semibold text-green-600">$14.99</p>
+                <p class="text-xs text-gray-500">1 day ago</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="bg-white rounded-lg shadow p-6 admin-card">
+          <h3 class="text-lg font-semibold text-gray-900 mb-4">Quick Actions</h3>
+          <div class="space-y-3">
+            <button
+              class="w-full bg-blue-600 text-white py-2 px-4 rounded-lg hover:bg-blue-700 transition-colors text-left"
+            >
+              <div class="flex items-center">
+                <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 6v6m0 0v6m0-6h6m-6 0H6"
+                  ></path>
+                </svg>
+                Add New User
+              </div>
+            </button>
+            <button
+              class="w-full bg-green-600 text-white py-2 px-4 rounded-lg hover:bg-green-700 transition-colors text-left"
+            >
+              <div class="flex items-center">
+                <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+                  ></path>
+                </svg>
+                View Analytics
+              </div>
+            </button>
+            <button
+              class="w-full bg-purple-600 text-white py-2 px-4 rounded-lg hover:bg-purple-700 transition-colors text-left"
+            >
+              <div class="flex items-center">
+                <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"
+                  ></path>
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"
+                  ></path>
+                </svg>
+                System Settings
+              </div>
+            </button>
+            <button
+              class="w-full bg-orange-600 text-white py-2 px-4 rounded-lg hover:bg-orange-700 transition-colors text-left"
+            >
+              <div class="flex items-center">
+                <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"
+                  ></path>
+                </svg>
+                Support Tickets
+              </div>
+            </button>
+          </div>
+        </div>
+
+        <!-- System Status -->
+        <div class="bg-white rounded-lg shadow p-6 admin-card">
+          <h3 class="text-lg font-semibold text-gray-900 mb-4">System Status</h3>
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="text-gray-700">API Status</span>
+              <span
+                class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800"
+              >
+                <span class="w-2 h-2 bg-green-400 rounded-full mr-1"></span>
+                Operational
+              </span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-gray-700">Database</span>
+              <span
+                class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800"
+              >
+                <span class="w-2 h-2 bg-green-400 rounded-full mr-1"></span>
+                Healthy
+              </span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-gray-700">Payment System</span>
+              <span
+                class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-green-100 text-green-800"
+              >
+                <span class="w-2 h-2 bg-green-400 rounded-full mr-1"></span>
+                Active
+              </span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-gray-700">Deployment Engine</span>
+              <span
+                class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium bg-yellow-100 text-yellow-800"
+              >
+                <span class="w-2 h-2 bg-yellow-400 rounded-full mr-1"></span>
+                Maintenance
+              </span>
+            </div>
+            <div class="flex items-center justify-between">
+              <span class="text-gray-700">Uptime</span>
+              <span class="text-sm font-medium text-gray-900">99.9%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      // Revenue Chart
+      const revenueCtx = document.getElementById('revenueChart').getContext('2d');
+      new Chart(revenueCtx, {
+        type: 'line',
+        data: {
+          labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+          datasets: [
+            {
+              label: 'Revenue ($)',
+              data: [12000, 19000, 15000, 25000, 22000, 30000],
+              borderColor: 'rgb(59, 130, 246)',
+              backgroundColor: 'rgba(59, 130, 246, 0.1)',
+              tension: 0.4,
+            },
+          ],
+        },
+        options: {
+          responsive: true,
+          plugins: {
+            legend: {
+              display: false,
+            },
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+            },
+          },
+        },
+      });
+
+      // User Growth Chart
+      const userCtx = document.getElementById('userChart').getContext('2d');
+      new Chart(userCtx, {
+        type: 'bar',
+        data: {
+          labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+          datasets: [
+            {
+              label: 'New Users',
+              data: [65, 89, 80, 81, 56, 95],
+              backgroundColor: 'rgba(147, 51, 234, 0.8)',
+              borderColor: 'rgb(147, 51, 234)',
+              borderWidth: 1,
+            },
+          ],
+        },
+        options: {
+          responsive: true,
+          plugins: {
+            legend: {
+              display: false,
+            },
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+            },
+          },
+        },
+      });
+
+      // Add interactive effects
+      document.addEventListener('DOMContentLoaded', function () {
+        const cards = document.querySelectorAll('.admin-card');
+        cards.forEach((card, index) => {
+          card.style.opacity = '0';
+          card.style.transform = 'translateY(20px)';
+          setTimeout(() => {
+            card.style.transition = 'all 0.6s ease-out';
+            card.style.opacity = '1';
+            card.style.transform = 'translateY(0)';
+          }, index * 100);
+        });
+      });
+    </script>
+  </body>
+</html>
