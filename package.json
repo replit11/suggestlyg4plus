@@ -102,7 +102,7 @@
   "dependencies": {
     "@octokit/rest": "^22.0.0",
     "@stripe/stripe-js": "^2.4.0",
-    "@vercel/sdk": "^1.10.4",
+    "@vercel/sdk": "^1.11.0",
     "axios": "^1.6.0",
     "clsx": "^2.0.0",
     "date-fns": "^3.0.0",
