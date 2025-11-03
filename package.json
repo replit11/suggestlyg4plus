@@ -105,7 +105,7 @@
     "@vercel/sdk": "^1.10.4",
     "axios": "^1.6.0",
     "clsx": "^2.0.0",
-    "date-fns": "^3.0.0",
+    "date-fns": "^4.1.0",
     "dotenv": "^17.2.1",
     "firebase": "^10.7.0",
     "framer-motion": "^10.16.4",
